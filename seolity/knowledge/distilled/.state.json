@@ -142,5 +142,77 @@
       "input": 2,
       "output": 3365
     }
+  },
+  "en/google-images": {
+    "hash": "cb9c894dcba53d4c64b890458bd3f004de9c1986530f2f80824a021912007ccd",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1640
+    }
+  },
+  "fa/google-images": {
+    "hash": "cb9c894dcba53d4c64b890458bd3f004de9c1986530f2f80824a021912007ccd",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 3291
+    }
+  },
+  "en/google-links-crawlable": {
+    "hash": "5471f026cf8564ee342385e3f218d2d3427fd2f23405c0ef0918758642d1f00b",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1274
+    }
+  },
+  "fa/google-links-crawlable": {
+    "hash": "5471f026cf8564ee342385e3f218d2d3427fd2f23405c0ef0918758642d1f00b",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 2517
+    }
+  },
+  "en/google-redirects": {
+    "hash": "cdf0e73172d5aa45221a4bcfad3ecf1925a2136328f1ba8da5dcee1a7562834d",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1637
+    }
+  },
+  "fa/google-redirects": {
+    "hash": "cdf0e73172d5aa45221a4bcfad3ecf1925a2136328f1ba8da5dcee1a7562834d",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 2911
+    }
+  },
+  "en/google-canonical": {
+    "hash": "8c1a6071f3ad9329dcbb7388a92697e8669aec70f082af6ca9f534fdc4766e61",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1888
+    }
+  },
+  "fa/google-canonical": {
+    "hash": "8c1a6071f3ad9329dcbb7388a92697e8669aec70f082af6ca9f534fdc4766e61",
+    "updated": "2026-11-23",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 3105
+    }
   }
 }

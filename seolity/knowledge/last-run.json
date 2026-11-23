@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-16T11:20:28.875Z",
+  "date": "2026-11-23T12:45:17.533Z",
   "engine": "claude",
   "model": "sonnet",
   "distilled": 8,
@@ -13,13 +13,21 @@
     "| fa/google-spam-policies | unchanged |",
     "| en/google-title-links | unchanged |",
     "| fa/google-title-links | unchanged |",
-    "| en/google-snippets | updated (7 sections) |",
-    "| fa/google-snippets | updated (6 sections) |",
-    "| en/google-ecommerce | updated (4 sections) |",
-    "| fa/google-ecommerce | updated (6 sections) |",
-    "| en/google-product-structured-data | updated (5 sections) |",
-    "| fa/google-product-structured-data | updated (5 sections) |",
-    "| en/google-structured-data-policies | updated (6 sections) |",
-    "| fa/google-structured-data-policies | updated (6 sections) |"
+    "| en/google-snippets | unchanged |",
+    "| fa/google-snippets | unchanged |",
+    "| en/google-ecommerce | unchanged |",
+    "| fa/google-ecommerce | unchanged |",
+    "| en/google-product-structured-data | unchanged |",
+    "| fa/google-product-structured-data | unchanged |",
+    "| en/google-structured-data-policies | unchanged |",
+    "| fa/google-structured-data-policies | unchanged |",
+    "| en/google-images | updated (6 sections) |",
+    "| fa/google-images | updated (7 sections) |",
+    "| en/google-links-crawlable | updated (5 sections) |",
+    "| fa/google-links-crawlable | updated (5 sections) |",
+    "| en/google-redirects | updated (6 sections) |",
+    "| fa/google-redirects | updated (6 sections) |",
+    "| en/google-canonical | updated (6 sections) |",
+    "| fa/google-canonical | updated (5 sections) |"
   ]
 }
