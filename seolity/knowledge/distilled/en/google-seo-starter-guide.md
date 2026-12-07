@@ -1,78 +1,81 @@
 ---
-title: Google SEO Starter Guide: Core On-Page and Site Basics
+title: Google SEO Starter Guide: Core On-Page and Site Organization Practices
 lang: en
 topic: on-page
-tags: on-page, content, site-architecture, canonicalization, title-links, snippets, images, internal-linking
+tags: on-page, content, site-architecture, internal-linking, meta, images, canonical
 sources: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-updated: 2026-11-10
+updated: 2026-12-07
 generated: knowledge-builder
 ---
 
-# Google SEO Starter Guide: Core On-Page and Site Basics
+# Google SEO Starter Guide: Core On-Page and Site Organization Practices
 
-Overview of the most common and effective SEO improvements: helping Google find and render content, organizing URLs, creating useful people-first content, and shaping titles, snippets and images. It also lists myths not worth prioritizing, so effort goes where it matters.
+Overview of Google's foundational SEO practices: helping Google find and render content, organizing URLs, writing useful people-first content, shaping title links and snippets, optimizing images and videos, and linking responsibly. It also lists common SEO myths that deserve little attention, so effort goes to what matters.
 
-## Crawling, indexing and rendering
+## Crawling, indexing and visibility checks
 
-- Check whether the site is already indexed by searching with the site: operator before doing discovery work; if results appear, the site is in the index.
-- Do let Google access the same resources as a user's browser (such as CSS and JavaScript) because hiding them can prevent Google from understanding pages and ranking them well.
-- Verify how Google sees a page with the URL Inspection Tool in Search Console.
-- If page content varies by visitor location, make sure you are satisfied with what Google sees from its crawler location, which is generally the US.
-- Submit a sitemap listing the URLs you care about if you want to, but it is not required; many CMSes create one automatically, and promoting the site comes first.
-- Use the documented methods to block crawling or indexing for files, directories or whole sections you do not want in search results.
-- Allow time before judging changes: some take hours and others months, so wait a few weeks before assessing the impact and then iterate if needed.
+- Check whether your site is already indexed with the site: search operator before taking indexing actions, because many sites are found automatically and need no extra work.
+- Ensure Google can access the same resources as a user's browser (such as CSS and JavaScript). Blocking them can prevent Google from understanding pages, hurting visibility and rankings.
+- Use the URL Inspection Tool in Search Console to verify how Google sees a page.
+- If content differs by user location, confirm you are satisfied with what Google sees from its crawler location, which is generally the US.
+- Submit a sitemap listing the URLs you care about if you wish; it is optional, and many CMSs generate one automatically. Focus first on making people aware of your site.
+- Use the supported methods for blocking crawling or indexing when you do not want specific pages, directories or the whole site in search results.
+- Allow several weeks before judging the effect of changes, since some take hours and others months. Iterate if results are unsatisfactory and your business allows it.
 
-## URL structure and duplicate content
+## URL structure and site organization
 
-- Use descriptive URLs with words useful to users (e.g. /pets/cats.html) instead of random identifiers, because URL words can appear as breadcrumbs in results.
-- On sites with more than a few thousand URLs, group topically similar pages in directories so Google can learn how often each directory changes and crawl accordingly.
-- Make each piece of content reachable through one URL where possible, to avoid confusing users and wasting crawl resources.
-- Redirect non-preferred duplicate URLs to the URL that best represents the content; if you can't redirect, use the rel="canonical" link element.
-- Don't panic about duplicate content: it is not a spam violation or a manual action trigger, and Google picks a canonical automatically if you don't. Copying other people's content is a different matter.
-- Don't reorganize a working site in a rush; search engines will likely understand pages as they are, and structure improvements pay off mainly long term on larger sites.
+- Use descriptive, human-readable words in URLs (e.g. /pets/cats.html) rather than random identifiers, because URL parts can appear as breadcrumbs and help users judge relevance.
+- On large sites (more than a few thousand URLs), group topically similar pages in directories so Google can learn how often each directory changes and crawl it accordingly.
+- Do not drop everything to reorganize an existing site: search engines will likely understand your pages as they are, and the structure mainly helps long term.
+- For ecommerce sites, which tend to be larger, put extra care into a search-friendly URL structure.
 
-## Content quality
+## Duplicate content and canonicalization
 
-- Prioritize compelling, useful content; it likely influences search presence more than any other suggestion in the guide.
-- Write text that is easy to read and well organized, free of spelling and grammar mistakes, split into paragraphs and sections with headings.
-- Create unique content from your own knowledge; don't copy others in part or in full, or simply rehash what is already published.
-- Review published content regularly and update it, or delete it if it is no longer relevant.
-- Write helpful, reliable, people-first content and cite expert or experienced sources to show expertise.
-- Anticipate the different terms that beginners and experts use for the same topic (e.g. "charcuterie" vs. "cheese board"), but don't worry about covering every variant because Google's language matching can relate pages to queries without exact terms.
+- Aim for each piece of content to be reachable through a single URL, because multiple URLs for the same information confuse users and waste crawling resources.
+- Redirect non-preferred duplicate URLs to the URL that best represents the content.
+- If redirecting is not possible, use the rel="canonical" link element to specify the preferred version.
+- Do not fear a duplicate content penalty: duplicate URLs are inefficient but do not cause a manual action. Copying other sites' content is a different matter and should be avoided.
+
+## Content quality and search terms
+
+- Prioritize compelling, useful content, which likely influences search presence more than any other tip in the guide.
+- Write text that is easy to read and well organized: use paragraphs, sections and headings, and avoid spelling and grammar mistakes.
+- Create unique content from your own knowledge instead of copying or rehashing what others have published.
+- Review published content regularly: update it as needed, or delete it if it is no longer relevant.
+- Write helpful, reliable, people-first content, and cite expert or experienced sources to show expertise.
+- Anticipate the different words beginners and experts use for the same topic (e.g. "charcuterie" vs. "cheese board"), but do not worry about covering every variation since Google's language matching is sophisticated.
 - Avoid ads or interstitials that distract users or make the content hard to read or use.
 
 ## Links
 
-- Link to relevant pages on your own and other sites, because links are how Google discovers most new pages and they give users and search engines context.
+- Link to relevant pages on your own and other sites, because links are how Google discovers most new pages and can corroborate what you write.
 - Write descriptive anchor text so users and search engines understand what the linked page contains before visiting.
-- Add nofollow or a similar annotation to links to resources you don't trust but still want to reference, to avoid being associated with them.
-- Make sure your CMS automatically adds nofollow or a similar annotation to links in user-generated content such as comments and forum posts, which also discourages spammers.
-- Promote the site through social media, community engagement, advertising, newsletters (with permission) and offline materials with your URL, but don't overdo it, since excessive promotion can fatigue people and be seen as manipulation.
+- Only link to external resources you trust. If you must link to untrusted content, add nofollow or a similar annotation to avoid being associated with that site.
+- Ensure your CMS automatically adds nofollow or a similar annotation to links in user-generated content such as forum posts and comments; this also discourages spammers.
 
 ## Title links and snippets
 
-- Write page titles that are unique to the page, clear, concise and an accurate description of the content; they feed the <title> element, which Google uses for title links.
-- Where useful, include the site or business name, the business location and what the page offers in the title.
-- Check that your CMS turns the titles you write into <title> elements; most do so automatically.
-- Remember that snippets come from the page's actual content, so put the key information in the visible text.
-- Write a meta description that is short (one or two sentences), unique to the page and covers its most relevant points, knowing Google may occasionally use it as the snippet.
+- Write a unique <title> for every page that is clear, concise and accurately describes the page content; Google uses the title element and on-page headings to generate title links.
+- Consider including your site or business name, location where relevant, and what the page offers in the title.
+- Remember snippets are drawn from the page content itself, so write clear on-page text; Google occasionally uses the meta description instead.
+- Write meta descriptions that are short, unique to the page, and contain its most relevant points, typically one or two sentences.
 
-## Images and video
+## Images and videos
 
-- Use sharp, clear, high-quality images so users can judge whether an image matches what they want.
-- Place images near text relevant to them (e.g. a yarn shop photo in that shop's review section) so Google can understand the image in context.
-- Add short, descriptive alt text through the alt attribute of the img element (or the CMS image description field) to explain how the image relates to the content.
-- For videos, embed them on a standalone page near relevant text, and write descriptive titles and descriptions.
+- Use sharp, high-quality images and place them near text relevant to the image, since surrounding text helps Google understand the image in context.
+- Add descriptive alt text via the alt attribute of the img element (or your CMS's image description field) explaining how the image relates to your content.
+- For videos, embed them on a standalone page near relevant text, and use high-quality video content.
+- Write descriptive video titles and descriptions, applying the same title best practices as for pages.
 
-## Myths not to prioritize
+## Promotion and low-priority myths
 
-- Don't add the keywords meta tag; Google Search doesn't use it.
-- Avoid keyword stuffing, including variations, because it tires users and violates Google's spam policies.
-- Choose domain names and URL paths for business and marketing reasons; keywords in them have hardly any ranking effect beyond appearing in breadcrumbs.
-- Pick a TLD for country targeting only if relevant (e.g. .ch for Switzerland); otherwise Google doesn't care which TLD you use.
-- Don't aim for a magic word count; content length alone doesn't matter for ranking, and writing naturally with varied words gives more chances to match queries.
-- Choose subdomains or subdirectories based on what suits your business, not on SEO assumptions.
-- Don't obsess over heading order or count: semantic order helps screen readers but doesn't matter to Google Search, and if you feel there are too many headings, there probably are.
-- Don't treat PageRank/links as the only signal, since Google uses many ranking signals, and don't treat E-E-A-T as a ranking factor.
+- Promote your site through social media, community engagement, advertising, newsletters (with permission) and by listing the URL on offline materials; avoid over-promotion, which can fatigue people and look like manipulation.
+- Do not use the keywords meta tag, because Google Search does not use it.
+- Avoid keyword stuffing: excessively repeating words, even in variations, tires users and violates Google's spam policies. Write naturally and vary wording.
+- Do not choose domain names or URL paths for ranking reasons; keywords there have hardly any effect beyond breadcrumbs, and the TLD matters only for targeting a specific country.
+- Do not chase a target word count or heading count: content length alone does not matter for ranking, though excessive headings are a sign of too many.
+- Use headings in semantic order for screen readers, though Google Search does not depend on heading order.
+- Choose between subdomains and subdirectories based on what suits your business and management needs, not for SEO reasons.
+- Do not treat E-E-A-T as a ranking factor, and remember PageRank is only one of many ranking signals.
 
 Source: https://developers.google.com/search/docs/fundamentals/seo-starter-guide

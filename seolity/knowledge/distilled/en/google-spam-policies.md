@@ -1,77 +1,70 @@
 ---
-title: Google spam policies: what to avoid and how to stay compliant
+title: Google spam policies: what to avoid on WordPress and WooCommerce sites
 lang: en
 topic: content
-tags: content, spam, eeat, cloaking, link-spam, scaled-content, affiliate, redirects, hacked-sites
+tags: content, spam, eeat, cloaking, link-spam, scaled-content, affiliate, redirects, security
 sources: https://developers.google.com/search/docs/essentials/spam-policies
-updated: 2026-11-10
+updated: 2026-12-07
 generated: knowledge-builder
 ---
 
-# Google spam policies: what to avoid and how to stay compliant
+# Google spam policies: what to avoid on WordPress and WooCommerce sites
 
-Google's spam policies describe deceptive or manipulative practices that can cause a site to rank lower or be removed from web search results, through automated systems or manual actions. Knowing them helps WordPress and WooCommerce sites avoid risky tactics and use legitimate alternatives such as qualified links, original content and honest redirects.
+Google's spam policies list deceptive or manipulative practices that can lower rankings or remove a site from search results. Knowing them helps keep WordPress and WooCommerce sites eligible to appear and protects users. The guidance below covers what to avoid and the legitimate alternatives.
 
-## Cloaking, redirects and hidden content
+## Content shown to users and search engines
 
-- Avoid showing search engines different content than users see (for example, inserting text or keywords only when the requesting user agent is a search engine), because this is cloaking and misleads users.
-- If JavaScript or images make content hard for search engines to access, follow Google's recommendations for making that content accessible to search engines and users rather than serving different versions.
-- Paywalls and gated content are not cloaking if Google can see the full gated content just like a person with access, and you follow Google's Flexible Sampling guidance.
-- Avoid sneaky redirects that send search engines one kind of content and users something significantly different, or that send only mobile or only desktop users to an unrelated spam domain.
-- Use redirects for legitimate purposes such as moving a site to a new address, consolidating several pages into one, or sending logged-in users to an internal page. The test is whether the redirect is meant to deceive users or search engines.
-- Avoid hidden text and links, such as white text on a white background, text behind an image, CSS positioning text off-screen, font size or opacity of 0, or linking a single small character.
-- Accordions, tabs, sliders, tooltips and screen-reader-only text that improves accessibility are acceptable ways to show and hide content, because they serve user experience and do not violate the policy.
-
-## Keyword stuffing and doorway pages
-
-- Write naturally and avoid repeating the same words or phrases so often that the text sounds unnatural, because that is keyword stuffing.
-- Avoid blocks of text listing cities and regions you want to rank for, and avoid lists of phone numbers that add no substantial value.
-- Avoid creating multiple sites, domains or near-identical pages targeted at specific queries, regions or cities that funnel users to one page, because these are doorway abuse.
-- Prefer a clearly defined, browseable site hierarchy over many substantially similar pages that resemble search results pages.
-- Avoid generating pages whose only purpose is to funnel visitors into the actual useful part of a site.
-
-## Links: buying, selling and user-generated links
-
-- Avoid buying or selling links for ranking purposes, including exchanging money, goods or services for links, or sending a product in exchange for a link.
-- Avoid excessive reciprocal link exchanges, partner pages created only for cross-linking, and automated programs that create links to your site.
-- Add rel="sponsored" or rel="nofollow" to the <a> tag for paid, sponsored or advertising links so they do not pass ranking credit; qualified links are not a policy violation.
-- Avoid keyword-rich or hidden links in widgets distributed across sites, widely distributed footer or template links, and low-quality directory or bookmark links.
-- Avoid guest posts, advertorials or press releases on other sites that contain optimized anchor text and pass ranking credit in exchange for payment.
-- Do not require a link as part of a Terms of Service or contract without letting the third-party content owner qualify the outbound link.
-- Protect public areas such as comments, forums and uploads from spam, because user-generated spam (comment spam, spammy forum posts, spammy accounts or uploaded files) can harm your site, and owners are often unaware of it.
+- Avoid cloaking: always serve the same content to users and to search engines. Showing different pages or inserting text only for search-engine user agents can lead to lower rankings or removal from results.
+- If JavaScript or images make content hard for search engines to access, follow Google's recommendations for making it accessible instead of serving different content to crawlers.
+- For paywalls or gated content, make sure Google can see the full gated content just as a person with access can, and follow Google's Flexible Sampling guidance. This is not considered cloaking.
+- Avoid hidden text and links: do not use white text on a white background, text behind images, off-screen CSS positioning, font size or opacity of 0, or links hidden in a single small character.
+- Accordions, tabs, sliders, tooltips and screen-reader-only text that improve user experience are allowed and do not violate the policy.
+- Avoid keyword stuffing: do not add lists of phone numbers, blocks of cities or regions you want to rank for, or unnaturally repeated words and phrases. Write naturally and in context.
 
 ## Scaled, scraped and thin content
 
-- Avoid generating many pages mainly to manipulate rankings. Using generative AI or other tools to produce many pages without adding value for users is scaled content abuse, however the content is created.
-- Avoid stitching together content from different pages, scraping feeds or search results, or synonymizing and translating other sites' content without adding value.
-- Avoid creating multiple sites to hide the scaled nature of content, and avoid pages whose content makes little sense to a reader but contains search keywords.
-- If you host scaled-abuse content on your site, exclude it from Search.
-- Do not republish or lightly modify other sites' content without original content or value, and do not build sites that merely embed or compile third-party media with no substantial added value.
-- On affiliate pages, do not copy product descriptions and reviews directly from the merchant. Add value through price information, original reviews, rigorous testing and ratings, product or category navigation and comparisons.
-- Avoid cookie-cutter affiliate sites or templates whose same or similar content is replicated across a site, multiple domains or languages.
+- Avoid scaled content abuse: do not generate many pages primarily to manipulate rankings, however they are created (including generative AI). Every page must add real value for users.
+- Do not scrape or republish other sites' content, or lightly alter it with synonyms, translation or automated transformations. Avoid stitching together content from other pages without adding value.
+- Do not build sites or pages that only embed or compile videos, images or feeds from elsewhere without substantial added value.
+- If you host scaled or low-value content on your site, exclude it from Search (for example with noindex).
+- Avoid thin affiliation: do not copy manufacturer or merchant product descriptions and reviews without original content, and avoid cookie-cutter affiliate templates repeated across a site, domains or languages.
+- Make affiliate and WooCommerce product pages valuable by adding price information, original reviews, rigorous testing and ratings, product or category navigation, and product comparisons.
+- Avoid creating many near-identical pages for similar queries or locations (doorway abuse). Prefer a clearly defined, browseable hierarchy of useful pages.
 
-## Site reputation, expired domains and third-party content
+## Links and third-party content
 
-- Avoid publishing third-party content on your site mainly to benefit from your site's established ranking signals, because this can violate the site reputation policy.
-- Third-party content is fine when it is genuinely integrated: consistent design and UX, quality in line with the main site, clear authorship and editorial responsibility, and not identical to content on many other sites.
-- Clearly disclose the commercial character of sponsored or affiliate content, identify the author and responsible editor, and make the section reachable through the site's navigation.
-- User-generated content areas, syndicated news, press release services, editorial columns and affiliate links with proper link treatment are not considered inconsistent with the policy.
-- Avoid buying an expired domain and repurposing it primarily to host low-value content that manipulates rankings, for example affiliate content on a former government site.
-- If part of your site is affected, you are notified in the Manual actions report and Search Console message center, and you can address the issue or file a reconsideration request.
+- Do not buy or sell links for ranking purposes, including exchanging money, goods or services, or free products for links. Avoid excessive link exchanges and automated link creation.
+- Qualify paid, sponsored or advertising links with rel="sponsored" or rel="nofollow" on the <a> tag. Buying and selling links for advertising is allowed when they are qualified.
+- Avoid optimized-anchor links in advertorials, guest posts or press releases distributed on other sites, and avoid keyword-rich links in widgets, footers or templates distributed across sites.
+- Avoid low-quality directory or bookmark links and forum or comment links with optimized anchor text in posts or signatures.
+- Do not require a link in terms of service or contracts without letting the third party qualify the outbound link.
+- Avoid site reputation abuse: do not publish third-party content on your site mainly to benefit from its established ranking signals. Third-party content is acceptable when it is genuinely integrated with the site.
+- To keep third-party content integrated, provide editorial oversight, consistent design and UX, clear authorship and responsibility, disclosure of commercial content, quality matching the main site, and navigation to it from the main site.
+- Avoid publishing the same or near-identical third-party content that also appears on multiple other sites.
+- Legitimate cases include syndicated news, press release services, user-generated content such as forums and comments, editorial columns, and affiliate links or ad units that are treated appropriately.
 
-## Security, malicious behavior and misleading functionality
+## Redirects and deceptive behavior
 
-- Secure your site and check regularly for hacked content such as injected code, injected pages, hidden links or text, and conditional redirects that depend on referrer, user agent or device.
-- Fix hacked sites promptly, because hackers often use cloaking to make the hack harder for the owner to notice.
-- Avoid hosting malware or unwanted software, and check that downloadable binaries on your site are not inadvertently classed as malware.
-- Avoid back button hijacking, which manipulates browser history or other functionality so users cannot immediately return to the previous page.
-- Do not build pages that claim to offer a tool or service (such as a generator, PDF merge or timer) but deliver deceptive ads or nothing.
-- Do not impersonate businesses, display false business information or publish fake customer support details, because scam and fraud content is filtered from results.
+- Avoid sneaky redirects: do not send search engines one thing and users another, or send mobile or search-referred visitors to different or spammy destinations.
+- Use redirects only for legitimate purposes such as moving a site to a new address, consolidating several pages into one, or sending logged-in users to an internal page.
+- Avoid misleading functionality: do not claim tools or services (such as generators, PDF merging or dictionaries) that you do not actually provide, or that lead users to deceptive ads.
+- Avoid back button hijacking: do not manipulate browser history or navigation so users cannot return immediately to the previous page. Check code imported from advertising platforms for this behavior.
+- Do not host malware or unwanted software, and check that downloadable files on your site are not considered malicious.
+- Do not engage in scams or fraud, such as impersonating a business, faking official support pages, or showing false contact information.
 
-## Other risks and policy circumvention
+## Security and user-generated spam
 
-- Do not send automated queries to Google, such as scraping results for rank checking, without express permission, because it violates the spam policies and Terms of Service.
-- Do not create new subdomains, subdirectories or sites to continue violating policies, because circumvention can lead to losing eligibility for features such as Top Stories and Discover, or to more of the site being removed.
-- Respect copyright and other legal removal processes, because a significant volume of valid removal requests against a site can lead to demotion of its other content.
+- Monitor your site for hacked content: code injection, injected pages, hidden links or text, and redirects that depend on referrer, user agent or device. Fix hacks promptly and follow security guidance.
+- Because hackers often use cloaking and hidden content to avoid detection, check pages as both a visitor arriving from search and a direct visitor.
+- Prevent user-generated spam by moderating comments, forum posts, user accounts and uploaded files in public areas of your site. Owners are often unaware of this spam.
+- Be careful when buying an expired domain: do not repurpose it mainly to host low-value content that exploits its past reputation.
+
+## Staying compliant and handling enforcement
+
+- Do not use automated queries or scrape Google results for rank checking without express permission, because this machine-generated traffic violates the spam policies and the Terms of Service.
+- Do not try to bypass the policies by creating new subdomains, subdirectories or sites to continue violating them. Circumvention can remove eligibility for features such as Top Stories and Discover, or lead to broader removals.
+- Expect that policy violations can result in lower rankings or removal from results, detected by automated systems or human review leading to a manual action.
+- If a manual action is applied, review the Manual actions report and Search Console messages, fix the problem and submit a reconsideration request.
+- A significant volume of valid copyright removal requests and other legal or personal information removals against a site can lead to demotion of other content on that site.
 
 Source: https://developers.google.com/search/docs/essentials/spam-policies

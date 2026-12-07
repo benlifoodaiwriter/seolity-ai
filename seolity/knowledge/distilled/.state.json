@@ -18,12 +18,12 @@
     }
   },
   "en/google-seo-starter-guide": {
-    "hash": "f7d30cd39626f7bb8fa9340ef44f1419aade9357beae0331847553f81edb3333",
-    "updated": "2026-11-10",
+    "hash": "022f42fe65b1fd64911f495becc88a7a1a8ceb0034ec62d27b9c8a60e30096d0",
+    "updated": "2026-12-07",
     "model": "sonnet",
     "tokens": {
       "input": 2,
-      "output": 2095
+      "output": 2106
     }
   },
   "fa/google-seo-starter-guide": {
@@ -36,21 +36,21 @@
     }
   },
   "en/google-spam-policies": {
-    "hash": "bfcd751dfd8488466b3fffad6afecc2e0ca3b31514df4ef6780d43bb76a5eb6a",
-    "updated": "2026-11-10",
+    "hash": "92757c6d7d5f6c01c3bbca87c185c39c63b55c16af52dfa776e1098190b05f4b",
+    "updated": "2026-12-07",
     "model": "sonnet",
     "tokens": {
       "input": 2,
-      "output": 2441
+      "output": 2240
     }
   },
   "fa/google-spam-policies": {
-    "hash": "bfcd751dfd8488466b3fffad6afecc2e0ca3b31514df4ef6780d43bb76a5eb6a",
-    "updated": "2026-11-10",
+    "hash": "92757c6d7d5f6c01c3bbca87c185c39c63b55c16af52dfa776e1098190b05f4b",
+    "updated": "2026-12-07",
     "model": "sonnet",
     "tokens": {
       "input": 2,
-      "output": 5303
+      "output": 4707
     }
   },
   "en/google-title-links": {
@@ -213,6 +213,42 @@
     "tokens": {
       "input": 2,
       "output": 3105
+    }
+  },
+  "en/google-robots-intro": {
+    "hash": "cfec36ebb97c7b42c0b9a57bbd026f456a5d02835295ed46dd7d49d7f4faa073",
+    "updated": "2026-12-07",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1064
+    }
+  },
+  "fa/google-robots-intro": {
+    "hash": "cfec36ebb97c7b42c0b9a57bbd026f456a5d02835295ed46dd7d49d7f4faa073",
+    "updated": "2026-12-07",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 2051
+    }
+  },
+  "en/google-sitemaps": {
+    "hash": "921d227caa5ad5cc8d42f8bf79ebfeeafcb8f9cdb02b963090b2ad9dc32298d5",
+    "updated": "2026-12-07",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 995
+    }
+  },
+  "fa/google-sitemaps": {
+    "hash": "921d227caa5ad5cc8d42f8bf79ebfeeafcb8f9cdb02b963090b2ad9dc32298d5",
+    "updated": "2026-12-07",
+    "model": "sonnet",
+    "tokens": {
+      "input": 2,
+      "output": 1922
     }
   }
 }

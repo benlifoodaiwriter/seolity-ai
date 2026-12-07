@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30T13:42:29.600Z",
+  "date": "2026-12-07T13:30:15.623Z",
   "engine": "claude",
   "model": "sonnet",
   "distilled": 8,
@@ -7,10 +7,10 @@
   "report": [
     "| en/google-helpful-content | unchanged |",
     "| fa/google-helpful-content | unchanged |",
-    "| en/google-seo-starter-guide | unchanged |",
-    "| fa/google-seo-starter-guide | unchanged |",
-    "| en/google-spam-policies | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| fa/google-spam-policies | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
+    "| en/google-seo-starter-guide | updated (8 sections) |",
+    "| fa/google-seo-starter-guide | AI failed: Expected ':' after property name in JSON at position 5500 (line 1 column 5501) |",
+    "| en/google-spam-policies | updated (6 sections) |",
+    "| fa/google-spam-policies | updated (7 sections) |",
     "| en/google-title-links | unchanged |",
     "| fa/google-title-links | unchanged |",
     "| en/google-snippets | unchanged |",
@@ -29,11 +29,9 @@
     "| fa/google-redirects | unchanged |",
     "| en/google-canonical | unchanged |",
     "| fa/google-canonical | unchanged |",
-    "| en/google-robots-intro | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| fa/google-robots-intro | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| en/google-sitemaps | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| fa/google-sitemaps | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| en/google-ai-features | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |",
-    "| fa/google-ai-features | AI failed: Claude Code: You've hit your 5-hour limit · resets 3pm (UTC) |"
+    "| en/google-robots-intro | updated (5 sections) |",
+    "| fa/google-robots-intro | updated (4 sections) |",
+    "| en/google-sitemaps | updated (5 sections) |",
+    "| fa/google-sitemaps | updated (4 sections) |"
   ]
 }
